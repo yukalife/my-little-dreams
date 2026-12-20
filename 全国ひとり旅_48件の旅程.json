@@ -1,0 +1,1528 @@
+{
+  "version": 1,
+  "trips": [
+    {
+      "id": "2027-01-16-群馬県",
+      "title": "四万温泉",
+      "prefecture": "群馬県",
+      "area": "東日本",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-17",
+      "seasonType": "冬の湯宿",
+      "seasonNote": "赤い橋に灯りがつく頃には、宿に戻って夕食と温泉。",
+      "itinerary": [
+        "中之条から四万温泉へ。温泉街を歩き、赤い橋と夜の積善館。夕食は宿で。",
+        "朝風呂と朝食。雪があれば湖まで足を延ばさず、温泉街でお茶をして帰る。"
+      ],
+      "stay": "積善館／1名枠要確認、代替は四万たむらの1名プランを検索",
+      "transport": "東大宮→大宮→高崎・中之条→路線バス",
+      "budgetMin": 30500,
+      "budgetMax": 67000,
+      "bookingNote": "奥四万湖は冬季アクセスとタクシー往復を確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.sekizenkan.co.jp/news/108/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-01-30-伊豆大島",
+      "title": "伊豆大島",
+      "prefecture": "東京都",
+      "area": "東日本",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "seasonType": "開催予定",
+      "seasonNote": "1/31は椿まつりの開催予定初日。島の花と三原山の黒い溶岩を一度に。",
+      "itinerary": [
+        "竹芝から船。天気を見て三原山の短い散策コースか地層大切断面。夜は温泉。",
+        "椿園を見て、時間が合えば椿まつりの初日へ。昼過ぎの船で竹芝へ。"
+      ],
+      "stay": "大島温泉ホテル（夕朝食・1名枠を確認）",
+      "transport": "都内・竹芝⇄大島の元町港または岡田港",
+      "budgetMin": 43000,
+      "budgetMax": 76000,
+      "bookingNote": "船の到着港は当日変わる場合あり。ハイキングと椿の時期、帰港便の時刻を確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.town.oshima.tokyo.jp/soshiki/kankou/kankou-event-calendar-reiwa8.html"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.tokaikisen.co.jp/boarding/fare/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-02-06-北海道",
+      "title": "札幌・さっぽろ雪まつり",
+      "prefecture": "北海道",
+      "area": "東日本",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-08",
+      "seasonType": "日程発表済",
+      "seasonNote": "2/4〜11の開催期間内。昼の雪像と、灯りが入った夜の雪像を両方見る。",
+      "itinerary": [
+        "羽田から新千歳を経て札幌へ。午後は大通の雪像、夜はすすきのの氷像。",
+        "午前は北海道庁旧本庁舎や喫茶。夕方に大通へ戻ってライトアップ。",
+        "ホテルの朝食をゆっくり。札幌駅から新千歳へ、午後の便で帰る。"
+      ],
+      "stay": "ソラリア西鉄ホテル札幌（朝食付き候補）",
+      "transport": "東大宮→羽田→新千歳→札幌",
+      "budgetMin": 65000,
+      "budgetMax": 120000,
+      "bookingNote": "大通・すすきのの開催情報と、降雪時の航空便を確認。",
+      "weekdayLeaveDates": [
+        "2027-02-08"
+      ],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.snowfes.com/news/948.html"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.sapporo.travel/hotel/detail/hotel_844/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-02-20-静岡県",
+      "title": "修善寺・紅白の梅",
+      "prefecture": "静岡県",
+      "area": "東日本",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-21",
+      "seasonType": "見頃目安",
+      "seasonNote": "例年2月上旬〜3月上旬に咲く梅。竹林と梅林、旅館の夕朝食を楽しむ。",
+      "itinerary": [
+        "三島から修善寺。修禅寺と桂川、旅館へ。冬の夜は宿で夕食を楽しむ。",
+        "朝の竹林の小径から修善寺梅林へ。花が早ければ三島の源兵衛川へ。"
+      ],
+      "stay": "新井旅館（1名夕朝食枠を確認）",
+      "transport": "東大宮→東京→三島→修善寺駅→バス",
+      "budgetMin": 41000,
+      "budgetMax": 83000,
+      "bookingNote": "新井旅館の日帰り特別見学は宿泊とは別に条件を確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://kanko.city.izu.shizuoka.jp/annual-events/annual-events-1231/"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://kanko.city.izu.shizuoka.jp/wp/wp-content/uploads/2026/11/1422fc4836b477227c6e45423b25d5c9.pdf#page=2"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-03-06-埼玉県",
+      "title": "秩父・長瀞",
+      "prefecture": "埼玉県",
+      "area": "東日本",
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-07",
+      "seasonType": "早春の里",
+      "seasonNote": "近場の一泊。秩父銘仙の色と番場通りを、日が落ちるまで見る。",
+      "itinerary": [
+        "秩父神社、番場通り、ちちぶ銘仙館。町家に泊まって地元の夕ごはん。",
+        "秩父鉄道で長瀞へ。岩畳、宝登山神社。天候が合えばラインくだりを追加。"
+      ],
+      "stay": "NIPPONIA 秩父 門前町／定員と1名枠要確認、代替はホテルルートインGrand秩父",
+      "transport": "東大宮→熊谷→秩父鉄道、または池袋→西武秩父",
+      "budgetMin": 27000,
+      "budgetMax": 58000,
+      "bookingNote": "ラインくだりは運航時のみ。県内でも宿を中心に一泊すると旅になりやすい。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.meisenkan.com/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-03-20-熊本県",
+      "title": "黒川温泉・湯あかり",
+      "prefecture": "熊本県",
+      "area": "西日本",
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-22",
+      "seasonType": "日程発表済",
+      "seasonNote": "3/31までの湯あかり。日中はゆっくり温泉を巡り、夕食後は竹灯籠を見に出る。",
+      "itinerary": [
+        "熊本空港から予約バス。宿に早めに入って温泉と夕食。夜に川沿いの灯り。",
+        "入湯手形で外湯を巡り、昼はあか牛かだご汁。朝晩の川沿いを撮る。",
+        "朝風呂と朝食。予約バスで空港へ。"
+      ],
+      "stay": "山みず木／1名枠要確認。温泉街から離れるため送迎相談、代替はいこい旅館を比較",
+      "transport": "東大宮→羽田→熊本空港→黒川温泉（予約バス）",
+      "budgetMin": 70000,
+      "budgetMax": 147000,
+      "bookingNote": "黒川と阿蘇の広域観光を同じ日に詰め込まない。外来入浴は当日の営業を確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.ichinoi.jp/yuakari/"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://kurokawaonsen.or.jp/tegata/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-04-03-奈良県",
+      "title": "ならまち・春の奈良公園",
+      "prefecture": "奈良県",
+      "area": "西日本",
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-04",
+      "seasonType": "見頃目安",
+      "seasonNote": "桜が合えば浮見堂。朝の公園とクラシックホテル、ならまちの和菓子を一泊で。",
+      "itinerary": [
+        "ならまちの格子の家、元興寺、喫茶や和菓子。奈良ホテル周辺に泊まる。",
+        "早めに奈良公園、東大寺と春日大社。昼に柿の葉寿司を食べて京都経由で帰る。"
+      ],
+      "stay": "奈良ホテル／朝食付き候補",
+      "transport": "東大宮→東京→京都→近鉄奈良",
+      "budgetMin": 52000,
+      "budgetMax": 88000,
+      "bookingNote": "奈良ホテルはクラシックな本館と改装された西館で客室の趣が異なる。必要ならホテル日航奈良も比較。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://yamatoji.nara-kankou.or.jp/012sakura/narakoen/ll30u0rs8c/"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://yamatoji.nara-kankou.or.jp/18course/04womans-journey/01north_area/qeq583berw/2day/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-04-17-福島県",
+      "title": "会津若松・鶴ヶ城の桜",
+      "prefecture": "福島県",
+      "area": "東日本",
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-18",
+      "seasonType": "見頃目安",
+      "seasonNote": "鶴ヶ城と桜が重なる週末を狙う。七日町で器を見て、夜は東山温泉へ。",
+      "itinerary": [
+        "会津若松到着後に七日町、鶴ヶ城。夕方は東山温泉・御宿東鳳で夕食。",
+        "朝風呂と朝食。飯盛山とさざえ堂、余裕があれば御薬園。郡山経由で帰る。"
+      ],
+      "stay": "御宿東鳳／夕朝食付き",
+      "transport": "東大宮→大宮→郡山→会津若松→周遊バス",
+      "budgetMin": 45000,
+      "budgetMax": 70000,
+      "bookingNote": "会津若松駅の乗継と宿の送迎条件を確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.tsurugajo.com/tsurugajo/sakura/"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.aizukanko.com/course/kyouiku_3"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-05-08-千葉県",
+      "title": "佐原・香取",
+      "prefecture": "千葉県",
+      "area": "東日本",
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-09",
+      "seasonType": "連休明け",
+      "seasonNote": "連休が明けた週末。小野川の朝と古い町家、舟めぐりをゆっくり。",
+      "itinerary": [
+        "午後に佐原着、小野川沿い、記念館、町家で夕食。日が落ちる前に川沿いをもう一度散歩。",
+        "朝の川沿いを散歩し、香取神宮へ。佐原で昼食を食べ、成田方面経由で帰る。"
+      ],
+      "stay": "佐原商家町ホテル NIPPONIA／1名枠要確認、代替はルートイン香取佐原駅前",
+      "transport": "東大宮→都内→成田→佐原、香取神宮へバスかタクシー",
+      "budgetMin": 28000,
+      "budgetMax": 62000,
+      "bookingNote": "香取神宮のバスが合わなければ駅からタクシー。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://maruchiba.jp/course/detail_65.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-05-22-高知県",
+      "title": "牧野植物園と日曜市",
+      "prefecture": "高知県",
+      "area": "西日本",
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-24",
+      "seasonType": "日曜開催",
+      "seasonNote": "日曜市の朝を挟んで、植物園に半日も使える週末にする。",
+      "itinerary": [
+        "高知空港から高知へ。高知城とひろめ市場、夜は鰹。",
+        "朝の日曜市。昼前に牧野植物園へ向かい、気になる花と温室をゆっくり。",
+        "ホテルで朝食、土佐のお菓子を選んで空港へ。"
+      ],
+      "stay": "城西館／1名枠要確認。2泊目はJRクレメントイン高知など駅寄りで調整",
+      "transport": "東大宮→羽田→高知龍馬空港→市内、植物園へMY遊バス等",
+      "budgetMin": 63000,
+      "budgetMax": 129000,
+      "bookingNote": "植物園は坂道あり。日曜市は日曜の設定日だけ。",
+      "weekdayLeaveDates": [
+        "2027-05-24"
+      ],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.makino.or.jp/guide/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-06-05-岩手県",
+      "title": "花巻・鉛温泉",
+      "prefecture": "岩手県",
+      "area": "東日本",
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-06",
+      "seasonType": "初夏の湯",
+      "seasonNote": "新緑と川音がある時期。藤三旅館で夕朝の部屋食を中心に。",
+      "itinerary": [
+        "新花巻から記念館へ。駅に戻り予約した送迎で藤三旅館。部屋で夕食。",
+        "朝風呂と部屋で朝食。送迎で新花巻へ。時間と営業日が合えば駅近くの山猫軒で昼食。"
+      ],
+      "stay": "鉛温泉 藤三旅館／一人旅の夕朝部屋食",
+      "transport": "東大宮→大宮→新花巻→宿送迎",
+      "budgetMin": 60500,
+      "budgetMax": 78000,
+      "bookingNote": "白猿の湯は混浴時間と女性専用時間がある。駅と記念館は坂があるためタクシー代を計上。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://namari-onsen-ryokan.com/kankou/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-06-19-茨城県",
+      "title": "水戸のあじさい・大洗",
+      "prefecture": "茨城県",
+      "area": "東日本",
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-20",
+      "seasonType": "見頃目安",
+      "seasonNote": "初日は保和苑のあじさい、翌日は海の朝。雨も屋内の水族館と組み合わせる。",
+      "itinerary": [
+        "水戸の保和苑であじさい。大洗へ移動して磯前神社、夜は宿で海鮮。",
+        "朝の神磯を観覧場所から見て、アクアワールドへ。水戸経由で帰る。"
+      ],
+      "stay": "大洗ホテル／夕朝食の1名枠要確認、代替は大洗パークホテル",
+      "transport": "東大宮→上野方面→水戸→大洗、バス・必要に応じタクシー",
+      "budgetMin": 32000,
+      "budgetMax": 63000,
+      "bookingNote": "神磯は指定の観覧場所から。市場を足す日は水族館後のバスを確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.city.mito.lg.jp/site/kankouinfo/28802.html"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.aquaworld-oarai.com/guide/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-07-03-滋賀県",
+      "title": "近江八幡・ラ コリーナ",
+      "prefecture": "滋賀県",
+      "area": "西日本",
+      "startDate": "2027-07-03",
+      "endDate": "2027-07-04",
+      "seasonType": "初夏の緑",
+      "seasonNote": "ラ コリーナの草屋根と焼きたて菓子。八幡堀では水面を眺める。",
+      "itinerary": [
+        "八幡堀、日牟禮八幡宮、新町通り。夜は近江牛の店を選ぶ。",
+        "午前にラ コリーナ。時間が合えば八幡山ロープウェー、または水郷めぐりに替える。"
+      ],
+      "stay": "ホテルニューオウミ／朝食付き候補",
+      "transport": "東大宮→東京→米原→近江八幡、路線バス",
+      "budgetMin": 44000,
+      "budgetMax": 74000,
+      "bookingNote": "水郷めぐりは定期船が動く時期と定員を確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.newomi.co.jp/omi/stay/tour.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-07-16-京都府",
+      "title": "祇園祭の宵山と宇治茶",
+      "prefecture": "京都府",
+      "area": "西日本",
+      "startDate": "2027-07-16",
+      "endDate": "2027-07-18",
+      "seasonType": "例年日程",
+      "seasonNote": "16日夕方の宵山、17日の山鉾巡行を見た翌日は宇治でお茶。",
+      "itinerary": [
+        "京都入り。夕方から前祭の宵山、提灯と祇園囃子。",
+        "午前は山鉾巡行。午後は宇治に移り、宇治川と抹茶を楽しむ。",
+        "朝霧橋、平等院、時間が合えば茶づなの体験。京都駅から帰る。"
+      ],
+      "stay": "ホテルグランヴィア京都など駅近に連泊",
+      "transport": "東大宮→東京→京都、宇治へはJRまたは京阪",
+      "budgetMin": 65000,
+      "budgetMax": 120000,
+      "bookingNote": "宵山と巡行の案内を確認。ホテルは京都駅周辺を候補に。",
+      "weekdayLeaveDates": [
+        "2027-07-16"
+      ],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.gionmatsuri.or.jp/schedule/"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://ja.kyoto.travel/event/major/gion/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-08-07-青森県",
+      "title": "青森ねぶた祭・海上運行",
+      "prefecture": "青森県",
+      "area": "東日本",
+      "startDate": "2027-08-07",
+      "endDate": "2027-08-08",
+      "seasonType": "例年日程",
+      "seasonNote": "8/7の昼ねぶたと夜の海上運行・花火を同じ日に。",
+      "itinerary": [
+        "朝の新幹線で青森へ。昼の大型ねぶた、夜は青森港の海上運行と花火。",
+        "A-FACTORYでりんごのお菓子。県立美術館へ寄るか、ワ・ラッセを見て帰る。"
+      ],
+      "stay": "ダイワロイネットホテル青森など青森駅周辺",
+      "transport": "東大宮→大宮→新青森→青森",
+      "budgetMin": 65000,
+      "budgetMax": 110000,
+      "bookingNote": "8/7の観覧席・花火観覧エリアと帰りの移動を事前確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.nebuta.jp/info/schedule/schedule.html"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.nebuta.jp/qa/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-08-28-秋田県",
+      "title": "大曲の花火・角館・田沢湖",
+      "prefecture": "秋田県",
+      "area": "東日本",
+      "startDate": "2027-08-28",
+      "endDate": "2027-08-30",
+      "seasonType": "日程発表済",
+      "seasonNote": "8/28の全国花火競技大会。次の日は角館の古い町並みで一息つく。",
+      "itinerary": [
+        "午前に大曲へ。夕方から観覧席へ、夜は大曲泊の想定。",
+        "午前に角館へ。武家屋敷、樺細工、稲庭うどん。角館泊。",
+        "接続が合えば田沢湖畔を朝に散歩。田沢湖駅か角館駅から帰る。"
+      ],
+      "stay": "大曲駅近くのホテル＋ホテルフォルクローロ角館",
+      "transport": "東大宮→大宮→秋田新幹線、初日は大曲",
+      "budgetMin": 80000,
+      "budgetMax": 140000,
+      "bookingNote": "最初に観覧席と8/28の宿、夜の移動を確認。最終日は接続を優先。",
+      "weekdayLeaveDates": [
+        "2027-08-30"
+      ],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.omagari-hanabi.com/news/1240"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.city.daisen.lg.jp/archive/contents-10356"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-09-03-富山県",
+      "title": "おわら風の盆・富山市",
+      "prefecture": "富山県",
+      "area": "東日本",
+      "startDate": "2027-09-03",
+      "endDate": "2027-09-05",
+      "seasonType": "日程発表済",
+      "seasonNote": "9/3が最終日。胡弓の音と夜の八尾を見て、翌日はガラス美術館へ。",
+      "itinerary": [
+        "午後早めに富山着。荷物を預け越中八尾へ。夜のおわらは帰りの列車・バスを先に調べる。",
+        "ガラス美術館と環水公園。夜は富山湾の寿司。",
+        "路面電車で岩瀬。町並みと器の店を見て富山駅から帰る。"
+      ],
+      "stay": "御宿 野乃富山など富山市内に連泊",
+      "transport": "東大宮→大宮→富山、路面電車",
+      "budgetMin": 55000,
+      "budgetMax": 100000,
+      "bookingNote": "9/3夜の越中八尾からの帰路を決めてから宿と列車を手配。",
+      "weekdayLeaveDates": [
+        "2027-09-03"
+      ],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.owara-gyoujiunei.com/stage.html"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.toyamashi-kankoukyoukai.jp/event/owara-kazenobon/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-09-18-徳島県",
+      "title": "鳴門・名画と渦潮",
+      "prefecture": "徳島県",
+      "area": "西日本",
+      "startDate": "2027-09-18",
+      "endDate": "2027-09-20",
+      "seasonType": "潮見表で調整",
+      "seasonNote": "敬老の日の3日間。美術館と潮のいい時間帯の渦潮を別枠で。",
+      "itinerary": [
+        "羽田から徳島空港、鳴門の宿へ。便に合えば渦の道か観潮船、夕方の海岸散歩。",
+        "大塚国際美術館に半日以上。時間が合う日に地元の藍染体験を追加するなら別枠で予約。",
+        "渦潮を見られなかった場合は潮見表に合わせ午前に振替。空港へ。"
+      ],
+      "stay": "アオアヲ ナルト リゾート／1名枠要確認。2泊目は鳴門駅周辺も可",
+      "transport": "東大宮→羽田→徳島空港→鳴門（バス・宿送迎・タクシー）",
+      "budgetMin": 67000,
+      "budgetMax": 137000,
+      "bookingNote": "渦潮は潮見表前提。藍染は別日・送迎かタクシーが必要な場合があるので総額上限側。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://o-museum.or.jp/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-10-16-新潟県",
+      "title": "越後湯沢・新米",
+      "prefecture": "新潟県",
+      "area": "東日本",
+      "startDate": "2027-10-16",
+      "endDate": "2027-10-17",
+      "seasonType": "秋の味覚",
+      "seasonNote": "魚沼のお米と温泉。山の紅葉が合えば苗場ドラゴンドラ、無理なら湯沢の町歩き。",
+      "itinerary": [
+        "駅でぽんしゅ館と爆弾おにぎり。温泉街と雪国館を歩き、髙半に早めに入る。",
+        "宿の朝食、川端康成ゆかりの「かすみの間」の見学可否を宿に確認。駅で米菓を選び帰る。"
+      ],
+      "stay": "雪国の宿 髙半／1名の夕朝食枠要確認",
+      "transport": "東大宮→大宮→越後湯沢",
+      "budgetMin": 32500,
+      "budgetMax": 58000,
+      "bookingNote": "ロープウェイは営業期間、利き酒は利用条件を確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://niigata-kankou.or.jp/spot/detail_10668.html"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://niigata-kankou.or.jp/spot/detail_7110.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-10-30-栃木県",
+      "title": "日光・秋の神橋",
+      "prefecture": "栃木県",
+      "area": "東日本",
+      "startDate": "2027-10-30",
+      "endDate": "2027-10-31",
+      "seasonType": "見頃目安",
+      "seasonNote": "神橋と金谷ホテルを中心に。中禅寺湖は道路の混み具合と色づき次第。",
+      "itinerary": [
+        "東武日光から神橋、輪王寺、東照宮。夕方は金谷ホテルで館内と夕食を楽しむ。",
+        "朝の神橋、二荒山神社と田母沢御用邸記念公園。湯波の昼食後に帰る。"
+      ],
+      "stay": "日光金谷ホテル／朝食付きまたは夕朝食付き",
+      "transport": "東大宮→大宮・栗橋方面→東武日光、バス",
+      "budgetMin": 34000,
+      "budgetMax": 66000,
+      "bookingNote": "宿代の上限は二食付寄り。夕食込みなら食費は外食の昼・甘味に合わせて下限側。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.nikko-kankou.org/features/Q%26A-autumn"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.nikko-kankou.org/public/spot/975"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-11-13-神奈川県",
+      "title": "箱根・紅葉と美術館",
+      "prefecture": "神奈川県",
+      "area": "東日本",
+      "startDate": "2027-11-13",
+      "endDate": "2027-11-14",
+      "seasonType": "見頃目安",
+      "seasonNote": "強羅の庭と紅葉、ポーラ美術館の森。宿でお風呂に入る時間も残す。",
+      "itinerary": [
+        "小田原から登山電車。彫刻の森美術館、強羅へ。宿で夕食と温泉。",
+        "バスでポーラ美術館。森の遊歩道とカフェ。強羅または小田原経由で帰る。"
+      ],
+      "stay": "箱根ゆとわ／1名プラン・食事内容確認",
+      "transport": "東大宮→小田原→箱根湯本→強羅",
+      "budgetMin": 34000,
+      "budgetMax": 62000,
+      "bookingNote": "芦ノ湖まで広げるなら2泊。美術館を優先する一泊。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.hakonenavi.jp/feature/7977"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.polamuseum.or.jp/info/access/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-11-27-石川県",
+      "title": "金沢・茶屋街と和菓子",
+      "prefecture": "石川県",
+      "area": "東日本",
+      "startDate": "2027-11-27",
+      "endDate": "2027-11-28",
+      "seasonType": "晩秋の路地",
+      "seasonNote": "夕暮れの主計町、加賀棒茶、温泉付きホテルの朝食を楽しむ。",
+      "itinerary": [
+        "ひがし茶屋街で「一笑」、浅野川沿いから主計町へ。夕飯は片町で金沢おでん。",
+        "ホテルの加賀の朝食、鈴木大拙館。時間があれば近江町市場で昼ごはん。"
+      ],
+      "stay": "金沢白鳥路 ホテル山楽／朝食付き",
+      "transport": "東大宮→大宮→金沢、徒歩・バス",
+      "budgetMin": 47000,
+      "budgetMax": 74000,
+      "bookingNote": "赤玉本店を選ぶ日は営業・予約枠を確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10156.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-12-04-長崎県",
+      "title": "長崎・洋館と港の灯り",
+      "prefecture": "長崎県",
+      "area": "西日本",
+      "startDate": "2027-12-04",
+      "endDate": "2027-12-05",
+      "seasonType": "冬の夜景",
+      "seasonNote": "夕方が早い季節に、東山手の石畳から港の夜景へ。",
+      "itinerary": [
+        "空港バスで市内。東山手・オランダ坂、時間が合えばグラバー園。夕方から稲佐山へ。",
+        "眼鏡橋と中島川、吉宗の茶碗蒸しと蒸し寿司。空港バスに合わせ移動。"
+      ],
+      "stay": "ホテルモントレ長崎／朝食付き候補",
+      "transport": "東大宮→羽田→長崎空港→市内、路面電車",
+      "budgetMin": 46000,
+      "budgetMax": 96000,
+      "bookingNote": "稲佐山が天候不良なら港の夕景と出島周辺へ。午前着・夕方便が取りやすい日を選ぶ。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.at-nagasaki.jp/spot/115"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2027-12-18-大阪府",
+      "title": "大阪・中之島の冬の灯り",
+      "prefecture": "大阪府",
+      "area": "西日本",
+      "startDate": "2027-12-18",
+      "endDate": "2027-12-19",
+      "seasonType": "例年の時期",
+      "seasonNote": "例年12月の中之島を狙う。開催前なら公会堂と川沿いの夜景を歩く。",
+      "itinerary": [
+        "大阪中之島美術館、中央公会堂周辺、中之島公園。夜は難波でお好み焼き。",
+        "北浜の喫茶で朝食。時間があれば大阪くらしの今昔館、または黒門市場のどちらか。"
+      ],
+      "stay": "ホテルリソルトリニティ大阪／朝食付き候補",
+      "transport": "東大宮→東京→新大阪→地下鉄",
+      "budgetMin": 49000,
+      "budgetMax": 78000,
+      "bookingNote": "美術館の展示と公会堂の見学日を選ぶ。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://hikari-kyoen.com/core/renaissance/"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://nakka-art.jp/visit/access/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-01-08-大分県",
+      "title": "別府・冬の湯けむり",
+      "prefecture": "大分県",
+      "area": "西日本",
+      "startDate": "2028-01-08",
+      "endDate": "2028-01-10",
+      "seasonType": "冬の湯",
+      "seasonNote": "湯けむりが見える鉄輪で地獄蒸し。明礬もゆっくり回る連休。",
+      "itinerary": [
+        "大分空港から別府・鉄輪へ。温泉街を散歩し夕食。",
+        "海地獄などを見て地獄蒸しの昼食。午後はバスで明礬温泉の湯の花小屋。",
+        "朝風呂。別府駅周辺でとり天か冷麺。空港行きバスへ。"
+      ],
+      "stay": "山荘 神和苑／1名枠要確認、2泊目の候補は別府駅寄りのAMANEK別府ゆらり",
+      "transport": "東大宮→羽田→大分空港→別府、路線バス",
+      "budgetMin": 69000,
+      "budgetMax": 145000,
+      "bookingNote": "地獄蒸しの受付と明礬の帰りのバスを確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.visit-oita.jp/spots/detail/5007"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-01-22-沖縄県",
+      "title": "那覇・壺屋と首里",
+      "prefecture": "沖縄県",
+      "area": "西日本",
+      "startDate": "2028-01-22",
+      "endDate": "2028-01-24",
+      "seasonType": "冬の街歩き",
+      "seasonNote": "器を探しやすい街歩き中心。寒緋桜が咲けば、合間に寄る候補を探す。",
+      "itinerary": [
+        "那覇空港からゆいレール。壺屋やちむん通りと第一牧志公設市場。国際通り周辺で夕食。",
+        "首里城公園と金城町石畳道、沖縄そば。午後は県立博物館・美術館、または壺屋の器探しに戻る。",
+        "朝ごはんと市場の買い物。ゆいレールで空港へ。"
+      ],
+      "stay": "ホテル ストレータ那覇／朝食付き候補",
+      "transport": "東大宮→羽田→那覇空港→ゆいレール、徒歩・バス",
+      "budgetMin": 59000,
+      "budgetMax": 126000,
+      "bookingNote": "首里城正殿の公開・工事状況は公式で旅行日に確認。離島を足す場合は別日程。",
+      "weekdayLeaveDates": [
+        "2028-01-24"
+      ],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://oki-park.jp/shurijo/ticket_guide"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-02-11-山形県",
+      "title": "蔵王温泉・樹氷",
+      "prefecture": "山形県",
+      "area": "東日本",
+      "startDate": "2028-02-11",
+      "endDate": "2028-02-13",
+      "seasonType": "見頃目安",
+      "seasonNote": "例年の樹氷シーズン。晴れ間を選べるように2泊。山寺は雪次第で文翔館へ。",
+      "itinerary": [
+        "山形駅から蔵王温泉。宿でチェックイン、ルートと運行状況を確認。",
+        "天候がいい時間に蔵王ロープウェイで樹氷。運休時は温泉街と喫茶。",
+        "朝風呂。山形駅に戻り、時間が合えば文翔館を見て帰る。"
+      ],
+      "stay": "蔵王国際ホテルなど蔵王温泉に2泊（1名枠を確認）",
+      "transport": "東大宮→大宮→山形→仙山線・蔵王温泉行きバス",
+      "budgetMin": 60000,
+      "budgetMax": 98000,
+      "bookingNote": "強風・視界不良なら温泉街と文翔館へ。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://yamagatakanko.com/attractions/detail_2721.html"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://zaoropeway.co.jp/winter/juhyo/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-02-26-東京都",
+      "title": "清澄白河・蔵前",
+      "prefecture": "東京都",
+      "area": "東日本",
+      "startDate": "2028-02-26",
+      "endDate": "2028-02-27",
+      "seasonType": "雨でも楽しめる",
+      "seasonNote": "現代美術館と暖かい喫茶を中心に、器と街の写真を楽しむ。",
+      "itinerary": [
+        "清澄庭園、東京都現代美術館、清澄白河のコーヒー。蔵前から隅田川を渡り、本所のホテルで泊まる。",
+        "蔵前の器・菓子店、浅草寺、隅田川。混む前に浅草へ行く順でも可。"
+      ],
+      "stay": "KAIKA 東京 by THE SHARE HOTELS／素泊まり・朝食付きの設定を確認",
+      "transport": "東大宮→上野・都内地下鉄",
+      "budgetMin": 21500,
+      "budgetMax": 46000,
+      "bookingNote": "県内相当の近さでも、夜と朝の散歩を入れると一泊する理由がある。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.gotokyo.org/jp/destinations/eastern-tokyo/kiyosumi-shirakawa/index.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-03-11-鹿児島県",
+      "title": "鹿児島市・仙巌園・桜島",
+      "prefecture": "鹿児島県",
+      "area": "西日本",
+      "startDate": "2028-03-11",
+      "endDate": "2028-03-13",
+      "seasonType": "春の南九州",
+      "seasonNote": "仙巌園から桜島を眺め、晴れた時間を選んで短い船旅。",
+      "itinerary": [
+        "空港バスで鹿児島市内。天文館で黒豚、城山のホテルへ。",
+        "午前は仙巌園。午後は桜島フェリーで桜島港へ。足湯や溶岩なぎさ遊歩道を少し歩く。",
+        "宿の朝食と展望、天文館でしろくま。空港バスへ。"
+      ],
+      "stay": "SHIROYAMA HOTEL kagoshima／朝食付き。2泊目は市内ホテルで調整可",
+      "transport": "東大宮→羽田→鹿児島空港→市内、桜島フェリー",
+      "budgetMin": 63000,
+      "budgetMax": 135000,
+      "bookingNote": "桜島は天候と噴火・降灰情報に合わせて市内散策へ入替。",
+      "weekdayLeaveDates": [
+        "2028-03-13"
+      ],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.senganen.jp/about/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-03-25-宮崎県",
+      "title": "青島・日南海岸",
+      "prefecture": "宮崎県",
+      "area": "西日本",
+      "startDate": "2028-03-25",
+      "endDate": "2028-03-27",
+      "seasonType": "春の海岸線",
+      "seasonNote": "海辺を歩く時間を取りやすい春。青島の朝と日南海岸を別日に。",
+      "itinerary": [
+        "宮崎空港から青島。青島神社、鬼の洗濯板、ボタニックガーデン。青島泊。",
+        "日南海岸のバスで鵜戸神宮。接続に余裕があればサンメッセ日南を同日に。",
+        "青島の朝を歩いて宮崎市街へ。チキン南蛮を食べ、空港へ。"
+      ],
+      "stay": "ANA ホリデイ・イン リゾート 宮崎／朝食付き",
+      "transport": "東大宮→羽田→宮崎空港→青島、日南海岸は路線バス",
+      "budgetMin": 57000,
+      "budgetMax": 120000,
+      "bookingNote": "鵜戸神宮の帰りのバスを先に確保。岩場は干満で見え方が変わる。",
+      "weekdayLeaveDates": [
+        "2028-03-27"
+      ],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.udojingu.or.jp/access/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-04-08-岡山県",
+      "title": "倉敷・春の美観地区",
+      "prefecture": "岡山県",
+      "area": "西日本",
+      "startDate": "2028-04-08",
+      "endDate": "2028-04-09",
+      "seasonType": "春の水辺",
+      "seasonNote": "朝の倉敷川と大原美術館。桜が残れば水面の写真も。",
+      "itinerary": [
+        "岡山・倉敷経由で美観地区へ。大原美術館に時間を取り、夜の倉敷川沿いを歩く。",
+        "早朝に川沿い。アイビースクエア、民藝や器の店。午後に岡山から帰る。"
+      ],
+      "stay": "倉敷アイビースクエア／朝食付き候補",
+      "transport": "東大宮→東京→岡山→倉敷",
+      "budgetMin": 52000,
+      "budgetMax": 83000,
+      "bookingNote": "大原美術館の休館日を基準に組む。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.okayama-kanko.jp/spot/detail_10226.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-04-29-佐賀県",
+      "title": "有田陶器市・嬉野温泉",
+      "prefecture": "佐賀県",
+      "area": "西日本",
+      "startDate": "2028-04-29",
+      "endDate": "2028-05-01",
+      "seasonType": "例年の時期",
+      "seasonNote": "例年のGW陶器市を狙う仮枠。器を選ぶ日は有田、食事とお茶は嬉野で。",
+      "itinerary": [
+        "福岡空港から博多、有田へ。陶器市を下見して、武雄の宿へ。",
+        "朝から有田の器を見比べ、午後は嬉野温泉へ。",
+        "朝食と嬉野茶。帰りに博多へ出て福岡空港から帰る。"
+      ],
+      "stay": "武雄温泉駅近くの宿＋和多屋別荘（1名枠を確認）",
+      "transport": "東大宮→羽田→福岡空港→博多→有田・武雄・嬉野",
+      "budgetMin": 66000,
+      "budgetMax": 138000,
+      "bookingNote": "2028年の陶器市日程、1名夕朝食枠、器の配送方法を確認。",
+      "weekdayLeaveDates": [
+        "2028-05-01"
+      ],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.arita-toukiichi.or.jp/"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.wataya.co.jp/access/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-05-13-鳥取県",
+      "title": "鳥取砂丘と民藝",
+      "prefecture": "鳥取県",
+      "area": "西日本",
+      "startDate": "2028-05-13",
+      "endDate": "2028-05-15",
+      "seasonType": "初夏の砂丘",
+      "seasonNote": "暑さが本格化する前に、砂丘を朝の時間帯に歩く。",
+      "itinerary": [
+        "羽田便で鳥取。城跡周辺と駅近くの鳥取民藝美術館、温泉の宿へ。",
+        "朝の便で砂丘へ。砂丘と砂の美術館、砂丘周辺で昼食後に市内へ戻る。",
+        "駅近くで朝食と土産選び。便に合わせ空港へ。"
+      ],
+      "stay": "観水庭こぜにや／1名二食枠要確認、2泊目は駅前ホテルで調整可",
+      "transport": "東大宮→羽田→鳥取空港→市内・砂丘バス",
+      "budgetMin": 60000,
+      "budgetMax": 122000,
+      "bookingNote": "砂の美術館は展示替え休館期間がある。城跡と仁風閣は公開状況を確認。",
+      "weekdayLeaveDates": [
+        "2028-05-15"
+      ],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.sand-museum.jp/access/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-05-27-香川県",
+      "title": "高松・直島のアート",
+      "prefecture": "香川県",
+      "area": "西日本",
+      "startDate": "2028-05-27",
+      "endDate": "2028-05-29",
+      "seasonType": "初夏の島",
+      "seasonNote": "地中美術館は中日の日曜に。月曜は高松で朝うどんを食べて帰る。",
+      "itinerary": [
+        "高松空港から市内へ。栗林公園、うどん、高松港近くに泊まる。",
+        "朝の船で直島へ。地中美術館と屋外作品、時間があれば本村の家プロジェクトを2か所程度。高松へ戻る。",
+        "港の朝散歩と朝うどん。空港へ。"
+      ],
+      "stay": "JRホテルクレメント高松 2泊／島泊に替えるならベネッセハウスは別予算",
+      "transport": "東大宮→羽田→高松空港→高松港→直島",
+      "budgetMin": 58000,
+      "budgetMax": 118000,
+      "bookingNote": "美術館は日時指定を優先。休館日や季節運航で船とバスの接続が変わる。",
+      "weekdayLeaveDates": [
+        "2028-05-29"
+      ],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://benesse-artsite.jp/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-06-03-福井県",
+      "title": "永平寺・恐竜博物館",
+      "prefecture": "福井県",
+      "area": "東日本",
+      "startDate": "2028-06-03",
+      "endDate": "2028-06-05",
+      "seasonType": "梅雨入り前後",
+      "seasonNote": "雨の日にも回りやすい恐竜博物館と、朝の永平寺を別日に。",
+      "itinerary": [
+        "福井着。えちぜん鉄道・バスで勝山の恐竜博物館。福井駅付近に戻って市内泊。",
+        "バスで永平寺へ。門前と伽藍をゆっくり見て、柏樹關の体験と宿ごはん。",
+        "朝の宿と門前を歩き、福井駅へ。越前そばを食べて帰る。"
+      ],
+      "stay": "福井駅前のドーミーイン福井＋親禅の宿 柏樹關／宿坊の1名枠要確認",
+      "transport": "東大宮→大宮→福井、勝山・永平寺は別日に移動",
+      "budgetMin": 66000,
+      "budgetMax": 114000,
+      "bookingNote": "坐禅・朝のおつとめは宿泊プランと開催日を確認。",
+      "weekdayLeaveDates": [
+        "2028-06-05"
+      ],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.fuku-e.com/stay/detail_4827.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-06-24-山梨県",
+      "title": "河口湖・ラベンダーの朝",
+      "prefecture": "山梨県",
+      "area": "東日本",
+      "startDate": "2028-06-24",
+      "endDate": "2028-06-25",
+      "seasonType": "見頃目安",
+      "seasonNote": "例年6月下旬からの大石公園。晴れた朝に、花越しの富士山を狙う。",
+      "itinerary": [
+        "久保田一竹美術館と湖畔。晴れていれば大石公園を先にしてもいい。",
+        "朝の大石公園でラベンダー。雲の多い日は河口湖美術館、昼にほうとう。"
+      ],
+      "stay": "湖のホテル／1名枠要確認、代替は富士レークホテルの1名プランを検索",
+      "transport": "東大宮→新宿→河口湖（高速バス または鉄道）",
+      "budgetMin": 31000,
+      "budgetMax": 63000,
+      "bookingNote": "富士山は朝の見え方も楽しみ。花の見頃は時期で変わる。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.fkchannel.jp/facility-03"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.itchiku-museum.com/museum/access.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-07-15-和歌山県",
+      "title": "高野山・宿坊の朝",
+      "prefecture": "和歌山県",
+      "area": "西日本",
+      "startDate": "2028-07-15",
+      "endDate": "2028-07-17",
+      "seasonType": "夏の山",
+      "seasonNote": "海の日の連休に杉並木へ。精進料理と朝のおつとめに合わせる。",
+      "itinerary": [
+        "新大阪・難波から高野山へ。宿坊に早めに着き、精進料理と体験。",
+        "朝勤行。金剛峯寺、壇上伽藍、霊宝館。奥之院は日がある時間に。宿坊で2泊目。",
+        "朝の散歩と朝食。ケーブル・南海電車から新大阪へ。"
+      ],
+      "stay": "高野山 恵光院／1名・夕朝食と体験条件を確認",
+      "transport": "東大宮→東京→新大阪→難波→極楽橋→高野山",
+      "budgetMin": 73000,
+      "budgetMax": 126000,
+      "bookingNote": "宿坊は食事、門限、朝の体験時刻を確認。1泊にするなら主要2か所程度。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.wakayama-kanko.or.jp/spots/detail_515.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-07-22-長野県",
+      "title": "松本・浅間温泉と本",
+      "prefecture": "長野県",
+      "area": "東日本",
+      "startDate": "2028-07-22",
+      "endDate": "2028-07-23",
+      "seasonType": "夏の湯宿",
+      "seasonNote": "街を歩いた後に、松本本箱で本と露天風呂。朝夕も宿でゆっくり。",
+      "itinerary": [
+        "松本城と中町通りを歩き、そば。路線バスで浅間温泉、松本本箱へ早めに入る。",
+        "朝食とお風呂。松本市美術館を見て帰る。"
+      ],
+      "stay": "松本十帖 松本本箱／露天風呂付き1名・夕朝食プランあり",
+      "transport": "東大宮→大宮→長野→松本、または新宿から特急",
+      "budgetMin": 58000,
+      "budgetMax": 100000,
+      "bookingNote": "長野経由と新宿経由を接続で選ぶ。費用は客室・曜日で幅が大きい。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://visitmatsumoto.com/course/detail_26.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-08-12-福岡県",
+      "title": "門司港・関門海峡花火",
+      "prefecture": "福岡県",
+      "area": "西日本",
+      "startDate": "2028-08-12",
+      "endDate": "2028-08-14",
+      "seasonType": "例年日程",
+      "seasonNote": "毎年8/13を狙う仮枠。宿と観覧条件を確認し、翌日に帰る。",
+      "itinerary": [
+        "北九州空港から小倉経由で門司港。レトロ建築と焼きカレー。",
+        "昼は九州鉄道記念館と喫茶。夕方から予約したエリアで海峡花火。",
+        "朝の港を歩き、小倉経由で空港へ。"
+      ],
+      "stay": "プレミアホテル門司港、花火日の1名枠を確認",
+      "transport": "東大宮→羽田→北九州空港→小倉→門司港",
+      "budgetMin": 63000,
+      "budgetMax": 120000,
+      "bookingNote": "2028年の開催発表後に観覧条件と1名枠を確認。",
+      "weekdayLeaveDates": [
+        "2028-08-14"
+      ],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://kitakyushucity.guide/spots/detail/c7c37729-9221-484e-a03e-15227cce3e1a"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.crossroadfukuoka.jp/event/13302"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-08-26-愛媛県",
+      "title": "道後温泉・夕暮れの外湯",
+      "prefecture": "愛媛県",
+      "area": "西日本",
+      "startDate": "2028-08-26",
+      "endDate": "2028-08-27",
+      "seasonType": "夏の夕涼み",
+      "seasonNote": "暑い昼は屋内へ。夕暮れに本館と商店街を歩いて、夜と朝は大和屋本店で。",
+      "itinerary": [
+        "空港から道後へ。本館か飛鳥乃湯泉で外湯、ハイカラ通りを散歩。旅館で夕食。",
+        "朝食後に松山城か道後の町歩き。鯛めしを食べ、空港バスで帰る。"
+      ],
+      "stay": "大和屋本店／夕朝食付き。街で夕食なら道後ややの朝食付き",
+      "transport": "東大宮→羽田→松山空港→道後温泉",
+      "budgetMin": 72000,
+      "budgetMax": 114000,
+      "bookingNote": "道後やや朝食付きなら総額から約2.9〜3.9万円を引き、街の夕食代を加算。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.iyokannet.jp/spot/6934"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-09-16-島根県",
+      "title": "松江・出雲・玉造温泉",
+      "prefecture": "島根県",
+      "area": "西日本",
+      "startDate": "2028-09-16",
+      "endDate": "2028-09-18",
+      "seasonType": "初秋の夕景",
+      "seasonNote": "宍道湖の夕日、松江の和菓子と出雲そば。温泉の夜は別日に。",
+      "itinerary": [
+        "出雲空港から松江へ。松江城、塩見縄手、宍道湖の夕景。松江市街泊。",
+        "午前は出雲大社と出雲そば。玉造温泉へ移動して旅館の夕朝食を楽しむ。",
+        "温泉街の朝散歩。玉作湯神社へ寄り、便に合わせ空港へ。"
+      ],
+      "stay": "松江駅前ホテル＋佳翠苑皆美／1名枠要確認",
+      "transport": "東大宮→羽田→出雲空港、JR・一畑電車・バス",
+      "budgetMin": 65000,
+      "budgetMax": 134000,
+      "bookingNote": "玉造温泉駅と温泉街は離れる。到着日に松江城へ入れない場合は翌朝に振替。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.kasuien-minami.jp/sightseeing/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-09-23-広島県",
+      "title": "尾道・活版印刷と渡船",
+      "prefecture": "広島県",
+      "area": "西日本",
+      "startDate": "2028-09-23",
+      "endDate": "2028-09-24",
+      "seasonType": "初秋の路地",
+      "seasonNote": "坂を歩く一泊。自分で作ったノートを持って、翌朝は渡船へ。",
+      "itinerary": [
+        "福山から尾道。坂と千光寺、予約できれば活版カムパネルラ。夜は街で尾道ラーメン。",
+        "尾道水道を眺めて朝食。駅前から渡船に乗って向島を少し歩き、戻って帰る。"
+      ],
+      "stay": "尾道倶楽部／朝食付きバスあり客室。費用を抑えるならみはらし亭個室も候補",
+      "transport": "東大宮→東京→福山→尾道",
+      "budgetMin": 70500,
+      "budgetMax": 99000,
+      "bookingNote": "荷物は軽く。活版体験の予約時間と坂の移動を先に決める。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html?yandex-source=desktop-maps"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-10-08-岐阜県",
+      "title": "秋の高山祭・飛騨古川",
+      "prefecture": "岐阜県",
+      "area": "東日本",
+      "startDate": "2028-10-08",
+      "endDate": "2028-10-10",
+      "seasonType": "例年日程",
+      "seasonNote": "毎年10/9〜10。前泊して屋台と夜祭の両方を狙う。",
+      "itinerary": [
+        "高山へ前日入り。時間が合えば午後は飛騨古川の水路と町並み。",
+        "朝市から秋の高山祭へ。屋台曳き揃え、天候がよければ夜祭。",
+        "午前は祭りか高山陣屋。昼過ぎの特急で名古屋経由、帰宅。"
+      ],
+      "stay": "本陣平野屋 花兆庵、祭り日は駅近の宿も比較",
+      "transport": "東大宮→東京→名古屋→特急ひだで高山",
+      "budgetMin": 80000,
+      "budgetMax": 145000,
+      "bookingNote": "荒天時の変更、宿、帰りの列車を確認。",
+      "weekdayLeaveDates": [
+        "2028-10-10"
+      ],
+      "links": [
+        {
+          "label": "開催・見頃",
+          "url": "https://www.hidatakayama.or.jp/special/detail_55.html"
+        },
+        {
+          "label": "観光・交通",
+          "url": "https://www.hidatakayama.or.jp/modelCourse/detail_54.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-10-21-宮城県",
+      "title": "仙台・松島の秋",
+      "prefecture": "宮城県",
+      "area": "東日本",
+      "startDate": "2028-10-21",
+      "endDate": "2028-10-22",
+      "seasonType": "秋の海",
+      "seasonNote": "空気が澄んだ日の松島を歩く。紅葉が進んでいたら円通院に長めに。",
+      "itinerary": [
+        "仙台で牛たん、定禅寺通とせんだいメディアテーク。夕方は駅周辺でずんだ。",
+        "仙石線で松島海岸へ。午前に遊覧船、瑞巌寺と円通院。お茶をして仙台経由で帰る。"
+      ],
+      "stay": "ホテルモントレ仙台／朝食別か朝食付き",
+      "transport": "東大宮→大宮→仙台",
+      "budgetMin": 39000,
+      "budgetMax": 60000,
+      "bookingNote": "船が欠航なら五大堂と観瀾亭を中心に。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.jre-travel.com/article/00212/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-11-04-兵庫県",
+      "title": "神戸・布引と港",
+      "prefecture": "兵庫県",
+      "area": "西日本",
+      "startDate": "2028-11-04",
+      "endDate": "2028-11-05",
+      "seasonType": "秋の花と夜景",
+      "seasonNote": "布引で花と街の高低差、夕方は港。翌朝は洋菓子やパンを選ぶ。",
+      "itinerary": [
+        "新神戸から布引ハーブ園、北野異人館。夕方はメリケンパーク、夜は港沿い。",
+        "ホテル朝食、旧居留地と南京町。洋菓子かパンを一つ選んで帰る。"
+      ],
+      "stay": "神戸メリケンパークオリエンタルホテル／朝食付き候補",
+      "transport": "東大宮→東京→新神戸、地下鉄やバス",
+      "budgetMin": 53000,
+      "budgetMax": 89000,
+      "bookingNote": "近畿出身でも、港の夜と朝をひとりで歩く順に絞ると鮮度が出る。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.kobeherb.com/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-11-23-山口県",
+      "title": "萩・白壁と萩焼",
+      "prefecture": "山口県",
+      "area": "西日本",
+      "startDate": "2028-11-23",
+      "endDate": "2028-11-25",
+      "seasonType": "晩秋の城下町",
+      "seasonNote": "祝日を起点に2泊。窯元と城下町それぞれに時間を残す。",
+      "itinerary": [
+        "羽田から山口宇部空港、新山口経由で萩へ。着いたら宿と城下町周辺を散歩。",
+        "菊屋家住宅、城下町、萩焼のギャラリー。予約できれば萩焼体験。午後に松陰神社・松下村塾。",
+        "菊ヶ浜か城下町を朝散歩。萩から新山口へ戻り空港へ。"
+      ],
+      "stay": "萩の宿 常茂恵／1名夕朝枠要確認、2泊目は萩ロイヤルインテリジェントホテルを比較",
+      "transport": "東大宮→羽田→山口宇部→新山口→萩、高速バスの接続優先",
+      "budgetMin": 71000,
+      "budgetMax": 146000,
+      "bookingNote": "空港から萩へは新山口で乗継。便次第で初日の観光は夕方の散歩程度。",
+      "weekdayLeaveDates": [
+        "2028-11-24"
+      ],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://yamaguchi-tourism.jp/spot/detail_14140.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-12-02-愛知県",
+      "title": "犬山・茶室と城下町",
+      "prefecture": "愛知県",
+      "area": "東日本",
+      "startDate": "2028-12-02",
+      "endDate": "2028-12-03",
+      "seasonType": "初冬の茶室",
+      "seasonNote": "有楽苑と犬山城。寒い日はお茶と名古屋の喫茶を中心に。",
+      "itinerary": [
+        "名古屋でモーニングか味噌料理。名鉄で犬山へ。犬山城と城下町、木曽川沿いに泊まる。",
+        "有楽苑と茶室、余裕があれば城とまちミュージアム。名古屋で食事を選んで帰る。"
+      ],
+      "stay": "ホテルインディゴ犬山有楽苑／朝食付き候補",
+      "transport": "東大宮→東京→名古屋→名鉄犬山",
+      "budgetMin": 52000,
+      "budgetMax": 91000,
+      "bookingNote": "有楽苑のお茶の提供・宿泊者特典は利用日に確認。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.meitetsu.co.jp/urakuen/info/index.html"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    },
+    {
+      "id": "2028-12-16-三重県",
+      "title": "伊勢・年の瀬の参道",
+      "prefecture": "三重県",
+      "area": "西日本",
+      "startDate": "2028-12-16",
+      "endDate": "2028-12-17",
+      "seasonType": "冬の朝参り",
+      "seasonNote": "年末年始を一歩早く外宮・内宮へ。朝の五十鈴川と赤福で旅を締める。",
+      "itinerary": [
+        "伊勢市駅着。外宮とせんぐう館、夕方に駅前の温泉宿へ。",
+        "バスで内宮へ。鳥居をくぐり五十鈴川を眺めてから、おはらい町・おかげ横丁で赤福と伊勢うどん。"
+      ],
+      "stay": "伊勢外宮参道 伊勢神泉／一人旅プランと夕朝食設定を確認",
+      "transport": "東大宮→東京→名古屋→近鉄またはJRで伊勢市",
+      "budgetMin": 54500,
+      "budgetMax": 90000,
+      "bookingNote": "内宮は朝、店の開店後に横丁へ。鳥羽も入れる場合は2泊。",
+      "weekdayLeaveDates": [],
+      "links": [
+        {
+          "label": "観光・交通",
+          "url": "https://www.isejingu.or.jp/access/"
+        }
+      ],
+      "status": "仮予定",
+      "note": "",
+      "actualCost": null
+    }
+  ]
+}
